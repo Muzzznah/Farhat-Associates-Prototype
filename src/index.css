@@ -38,3 +38,24 @@ a { color: inherit; text-decoration: none; }
   0%, 100% { transform: translateY(0);    opacity: 0.5; }
   50%       { transform: translateY(10px); opacity: 1;   }
 }
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-left: 1px solid rgba(255,255,255,.09);
+}
+
+@media (max-width: 1280px) {
+  .practice-grid {
+    grid-template-columns: 1fr;
+    border-left: none;
+  }
+  .practice-grid > * {
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255,255,255,.09);
+    min-height: unset !important;
+  }
+  .practice-grid > *:last-child {
+    border-bottom: none;
+  }
+}

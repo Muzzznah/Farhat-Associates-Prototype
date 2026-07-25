@@ -233,7 +233,7 @@ function Practice({ onSelectMatter }: { onSelectMatter: (matter: string) => void
           </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', borderLeft: `1px solid ${C.lineFaint}` }}>
+        <div className="practice-grid">
           {practices.map(p => <PracticeCard key={p.title} {...p} onSelect={() => onSelectMatter(p.title)} />)}
         </div>
       </div>
